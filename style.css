@@ -5,6 +5,7 @@
 	padding: 20px;
 	border-radius: 15px;
 	box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.15);
+	gap: 30px;
 }
 
 #menu h1{
@@ -14,9 +15,6 @@
      color: white;
 }
 
-#menu a:last-child{
-	margin-left: auto;
-}
 
 #menu a{
 	text-decoration: none;
@@ -26,13 +24,147 @@
      font-family: Georgia, serif;
      font-weight: bold;
 }
+#menu a:last-child{
+	margin-left: auto;
+}
 
 #slogan{
 	text-align: center;
-	font-family: "Poppins", sans-serif;
+	font-family: Georgia, serif;
+	color: #5a445a;
 }
 
 footer{
 	text-align: left;
 	margin-top: 200px;
+}
+
+#def h2{
+	text-align: left;
+	font-family: Georgia,serif;
+	font-size: 30px;
+	font-weight: bold;
+}
+
+#def{
+	width: 65%;
+	background: white;
+	border-radius: 25px;
+	padding: 20px;
+	box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+	background-color: #F6D5DC;
+	box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+	color: #333333;
+}
+
+#menu img{
+			width: 90px;
+	height: 90px;
+	border-radius: 50%;
+	object-fit: cover;
+}
+
+#def p{
+	font-size:15px;
+	line-height: 1.8;
+	font-family: Arial, sans-serif;
+}
+
+#presentation{
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+}
+	#menu-femme{
+		display: flex;
+	align-items: center;
+	background-color: #F6D5DC;
+	padding: 20px;
+	border-radius: 15px;
+	box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.15);
+	gap: 30px;
+	}
+#menu-femme a{
+	text-decoration: none;
+     color: white;
+     text-transform: uppercase;
+     font-size: large;
+     font-family: Georgia, serif;
+     font-weight: bold;
+}
+
+ #menu-femme #inspirantes{
+	text-decoration: underline;
+	 font-size: 20px;
+	 font-weight: bold;
+	 gap: 30px;
+}
+
+#menu-femme img{
+			width: 90px;
+	height: 90px;
+	border-radius: 50%;
+	object-fit: cover;
+}
+#menu-femme a:last-child{
+	margin-left: auto;
+}
+
+.carte-femme{
+	width: 320px;
+	padding: 15px;
+	background-color: white;
+	text-align: center;
+	object-fit: cover;
+}
+
+.carte-femme img{
+	width: 200px;
+	height: 250px;
+	border-radius: 15px;
+	object-fit: cover;
+	transition: 0.3s;
+}
+
+.carte-femme img:hover{
+	transform: scale(1.05);
+}
+
+.carte-femme p{
+	font-size: 15px;
+	font-style: italic;
+	text-align: center;
+}
+
+.carte-femme a{
+	text-decoration: none;
+	color: #5a445a;
+}
+
+.femmes{
+	display: flex;
+	background-color: white;
+	padding: 20px;
+	border-radius: 15px;
+	box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.15);
+	margin: 40px 0;
+	align-items: flex-start;
+	gap: 30px
+}
+
+.femmes img{
+	width: 200px;
+	height: auto;
+	border-radius: 10px;
+}
+
+.categorie{
+	font-size: 45px;
+	text-align: center;
+	color: #5c3b7d;
+	margin: 60px 0 40px 0;
+}
+
+.infos-femme{
+	color: #5a445a;
 }
